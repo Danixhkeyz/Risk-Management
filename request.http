@@ -1,0 +1,60 @@
+GET http://localhost:5100/api/risk
+
+###
+POST http://localhost:5100/api/risk
+Content-Type: application/json
+
+{
+    "title": " SQL Server testing 456",
+    "description": "The system is having issues with security testing 333",
+    "category": "Operational"
+}
+
+###
+POST http://localhost:5100/api/risk
+Content-Type: application/json
+
+{
+    "title": "Bad Request",
+    "description": "Team lacks experience with .NET Core and .Net MVC",
+    "category": "People",
+    "userId": "d79414b8-6482-4f9b-bf53-b43369208d30"
+}
+
+###
+PUT http://localhost:5100/api/risk/8a7a1180-f2a6-4704-3f04-08dec64c720a/analyze
+Content-Type: application/json
+
+{
+    "teamSize": 2,
+    "teamExperience": 1,
+    "requirementStability": "unstable",
+    "duration": 2,
+    "complexity": "Hard",
+    "likelihood": 1,
+    "impact": 2
+}
+
+###
+POST http://localhost:5100/api/risk/5bdd1686-84a4-45d3-3f03-08dec64c720a/mitigation-action
+Content-Type: application/json
+
+{
+     "riskLevel": "LOW",
+     "riskStatus": "Skill Risk"
+}
+
+###
+GET http://localhost:5100/api/risk/e6746daf-b51f-4569-3f06-08dec64c720a/mitigation-action
+
+###
+POST http://localhost:5100/api/Auth/Register
+Content-Type: application/json
+
+{
+  "fullName": "Ikushime",
+  "email": "",
+  "phoneNumber": "",
+  "role": "",
+  "password": ""
+}
